@@ -1,6 +1,0 @@
-accounts:
-    - accountName: Default
-      lifetime: {}
-      daily:
-        - date: "2026-11-15"
-          statisticscounterfields: {}
