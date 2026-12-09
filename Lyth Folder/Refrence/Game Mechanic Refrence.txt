@@ -1,0 +1,157 @@
+# Master Game Design & Systems Prompt: Roblox Tower Defense Game
+
+Use this comprehensive design prompt to architect, balance, and implement a **Roblox Tower Defense (TD)** game. It covers core combat loops, unit placement and targeting, wave/boss engineering, economy and progression, multiplayer/co-op systems, live-ops/monetization, and Roblox-specific performance and client-server architecture.
+
+---
+
+## 1. High-Concept & Core Gameplay Loop
+
+### Core Identity
+
+* **Pitch**: A tactical Roblox tower defense game combining **lane/path control**, **active ability timing**, **synergistic unit rosters**, and **risk-reward wave pacing**—built for both solo mastery and 2–4 player cooperative runs.
+* **Primary Loop (Per Match)**:
+1. **Prepare & Deploy**: Spend starting cash/gold to place towers on valid mounts (ground paths, elevated cliffs/hills, or aerial/hybrid slots) and assign targeting priorities.
+2. **Defend & Escalate**: Fight through escalating waves of varied enemies while earning wave clear bonuses, interest/income, and active ability charges.
+3. **Upgrade & Adapt**: Reinvest cash into mid-run tower upgrades, sell/reposition inefficient towers, and trigger active skills or team synergies to counter incoming threats (speedsters, shields, flying waves, bosses).
+4. **Resolve & Reward**: Survive the final wave (or push endless/challenge tiers) to earn account XP, currency, materials, and drops; failing refunds partial progress or awards milestone checkpoints depending on mode.
+
+
+
+### Win / Loss Conditions
+
+* **Base Health (Lives)**: A shared base/nexus/gate pool (e.g., 100 HP) that takes damage based on enemy max HP, remaining HP, or enemy weight class when enemies reach the exit.
+* **Victory**: Clear all waves in a stage/difficulty, or reach a target wave threshold in Endless/Trials.
+* **Defeat**: Base HP hits `0`. Offer instant **Retry**, **Change Loadout**, **Return to Lobby**, or **Revive / Continue** (once per match via token/reward if appropriate, never Pay-to-Win bypasses in competitive modes).
+
+---
+
+## 2. Combat, Placement & Targeting Mechanics
+
+### Placement Types & Rules
+
+* **Ground Units**: Placed along or adjacent to paths; block/intercept if melee/barrier mechanics exist, or strike passing/nearby enemies.
+* **Hill / Elevated Units**: Placed on raised terrain/platforms; typically gain longer range, line-of-sight advantages over obstacles, or specialized artillery/sniper/support roles, with stricter slot counts.
+* **Air / Hybrid Units**: Hovering/aerial units or units that shift between ground, hill, or air states—vital for countering flying enemies and terrain hazards.
+* **Placement Validation**: Clear visual preview (valid green ghost vs. invalid red ghost), collision/overlap checks, path-blocking rules (preventing soft-locks if players build walls/barriers), and per-player/per-type placement caps.
+
+### Core Tower Stats & Scaling
+
+* **Damage**: Base hit damage, critical chance & critical multiplier, elemental/damage type (Physical, Magic/Energy, True/Piercing, DoT/Bleed/Burn).
+* **Range**: Attack radius/cone/line reach; affected by elevation, buffs, or upgrades.
+* **SPA (Seconds Per Attack) / Attack Speed**: Time between attacks; clarify how attack speed buffs stack (additive vs. multiplicative, with sensible caps to prevent animation/simulation glitches).
+* **Upgrade Tiers**: Typically 3–6 upgrade levels per tower during a match, each shifting stats, unlocking new attack shapes, or adding utility/debuffs.
+* **Sell / Refund Rules**: Predictable sell value (e.g., 70%–85% of total invested cash, or scaled by difficulty/modifiers) with confirmation for high-tier towers.
+
+### Attack Patterns & Targeting Modes
+
+* **Attack Shapes**: Single-target, splash/circle AoE, line/pierce, cone/cleave, chain/ricochet, beam/DoT, summon/pet, and aura/buff/economy.
+* **Targeting Priorities**:
+* *First* (furthest along path—best for finishing low-HP leaks)
+* *Last* (newest in range—useful for grouping/AoE)
+* *Strongest* (highest max/current HP—great for heavy targets/bosses)
+* *Closest* (nearest to tower)
+* *Weakest* / *Boss* / *Flying* / *Camo/Stealth* (when those enemy traits exist)
+
+
+* **Anti-Air & Trait Counters**: Explicitly design low- and mid-rarity options that can hit **Flying** or **Stealth/Shielded** enemies so progression never hits a hard wall without one specific top-rarity unit.
+
+### Active Abilities & Synergies
+
+* **Active Skills**: Cooldown- or charge-based abilities (e.g., burst strikes, lane slows, stun pulses, temporary overclocks, purification/cleanse).
+* **Synergies / Bonds / Factions**: Optional tag bonuses or duo/team synergies that reward smart roster building and positioning without making off-meta/solo play unviable.
+
+---
+
+## 3. Enemy Archetypes, Wave Design & Boss Encounters
+
+### Enemy Archetypes
+
+* **Standard / Swarms**: High count, moderate speed, low individual HP—tests AoE, cleave, and cash pacing.
+* **Fast / Rusher**: High movement speed, lower HP—punishes slow/high-SPA towers and poor placement at the front of the path.
+* **Tank / Armored**: High HP, armor/damage reduction, or shield layers—tests sustained DPS, armor shred, or high-burst towers.
+* **Flying**: Ignores ground obstacles/pathing quirks; requires anti-air capable towers.
+* **Special / Mechanic Enemies**:
+* *Stealth / Camo*: Requires detection or AoE/splash rules.
+* *Regen / Healer / Buffer*: Heals nearby allies or speeds up adjacent enemies—creates target-priority decisions.
+* *Splitter / Summoner*: Spawns smaller units on death or periodically.
+* *Corrupted / Debuffer*: Applies slow, stun, tower disable/jamming, or damage-amp curses.
+
+
+
+### Wave Pacing & Escalation
+
+* **Wave Structure**: Mix compositions rather than single-enemy filler waves; vary spacing, sub-waves, and mini-rushes.
+* **Player-Controlled Pacing**: Allow **Skip Wave** (with bonus cash/time reward) and **Speed Controls** (`1x`, `2x`, optionally `3x` in solo/casual modes) once players are comfortable.
+* **Difficulty Scaling**: Scale enemy HP, speed, resistances, or extra mechanics across **Normal / Hard / Nightmare / Endless** rather than turning every enemy into a bullet sponge.
+
+### Boss Mechanics
+
+* **Telegraphed Phases**: Clear visual/audio wind-ups before major abilities (stuns, tower disables, lane hazards, shield phases, minions).
+* **Counterplay**: Reward active abilities, debuff/purify/crowd-control towers, and focused DPS windows rather than passive stat checks alone.
+
+---
+
+## 4. Economy, Progression & Game Modes
+
+### In-Match Economy
+
+* **Cash Sources**: Starting cash, per-enemy bounty, wave-clear bonus, skip-wave bonus, and economy/utility towers.
+* **Pacing Guardrails**: Keep early game engaging (place a starter tower quickly), mid-game meaningful (choices between upgrading core towers vs. expanding coverage), and late-game tense (high-cost upgrades vs. emergency abilities/repositioning).
+
+### Out-of-Match Progression
+
+* **Account / Player Level & Loadout Slots**: Unlock loadout slots, basic utilities, or modes smoothly through play.
+* **Unit Acquisition & Upgrades**: Clear acquisition paths (summoning/banners, crafting/shards, quest/challenge unlocks, boss/raid rewards) with **bad-luck protection / pity** on any randomized pool.
+* **Evolution / Awakening / Skill Trees**: Post-unlock progression that lets favorite units evolve or branch into distinct tactical builds.
+
+### Game Modes
+
+* **Story / Campaign**: Structured stages introducing mechanics, enemy traits, and bosses with star/objective ratings.
+* **Challenges (Daily / Weekly)**: Mutators (e.g., restricted factions, double speed, fragile base, no-economy towers) with rotating rewards.
+* **Raids / Co-Op Bosses**: Multi-player encounters with shared coordination, roles, or phase mechanics.
+* **Endless / Trials**: Scaling waves for leaderboards, mastery badges, and long-run testing.
+
+---
+
+## 5. Multiplayer, UX & Roblox Live-Ops
+
+### Multiplayer & Co-Op
+
+* **Squad & Matchmaking**: Support solo play, party queues, and quick matchmake with clear mode/difficulty selection.
+* **Shared vs. Individual Resources**: Decide clearly whether cash, placement caps, and base HP are shared or per-player, and prevent griefing (e.g., block/restrict troll placement or toxic selling if applicable).
+* **Readability**: Keep visual effects crisp so 4 players' towers, projectiles, and abilities don't tank frame rates or obscure enemy paths.
+
+### UI / UX & Game Feel
+
+* **At-a-Glance HUD**: Wave counter, enemy count/boss bar, cash, base HP, speed/skip controls, and selected-tower upgrade/sell/target panel.
+*  Tactile Feedback: Hit-stop/impact sparks, distinct sound effects for upgrades/crits/boss warnings, floating damage numbers (with a toggle for low-end devices), and clear upgrade stat deltas (`+Damage`, `-SPA`, `+Range`).
+
+### Monetization & Retention (Roblox Best Practices)
+
+* **Fair & Transparent**: Prioritize cosmetics, convenience, extra slots, battle/season passes, and time-savers over pay-to-win power that invalidates skill/strategy.
+* **Retention Loops**: Daily/weekly quests, milestone rewards, events, and codes—without punishing players for missing a day.
+
+---
+
+## 6. Roblox Technical Architecture & Performance
+
+### Client-Server Authority
+
+* **Server-Authoritative Core**: Run wave spawning, enemy movement/HP, cash grants, tower placement/upgrades/selling, and base damage on the **server** to prevent exploiters from granting infinite cash, skipping waves, or faking kills.
+* **Client Visuals & Prediction**: Render smooth unit animations, projectiles, VFX, and placement ghosts on the **client**, synchronizing state cleanly via `RemoteEvents` / `RemoteFunctions` (or `Zap` / `ByteNet` if using a networking library).
+
+### Performance & Scalability
+
+* **Object Pooling & Lightweight Models**: Reuse projectiles, VFX, and enemy rigs/models instead of constant `Instance.new` / `:Destroy()` churn; avoid heavy physics simulations for hundreds of enemies when path/spline or step-based movement is faster and deterministic.
+* **Data Persistence**: Save player data safely using `DataStoreService` with retry logic, session locking (to prevent duplication/data loss across servers), schema versioning, and defensive validation on load.
+* **Testing & Telemetry**: Track wave completion rates, where players wipe, average match length, and client FPS/memory across PC and mobile devices.
+
+---
+
+## 7. How to Use This Prompt to Generate Specific Deliverables
+
+When asking an AI or team to build from this prompt, specify:
+
+1. **The exact subsystem** you want next (e.g., *enemy movement & wave spawner Luau architecture*, *tower stat & upgrade curve table*, *HUD layout & tower selection panel*, or *co-op cash & placement rules*).
+2. **Your game's theme & scale** (e.g., *anime/fantasy/sci-fi/horror*, *30–40 units*, *solo + 4-player co-op*, *target session length of 10–20 minutes*).
+3. **Output format** (e.g., *Luau module scripts with types*, *JSON/table config schemas*, *balance formulas*, or *UI/UX wireframes*).

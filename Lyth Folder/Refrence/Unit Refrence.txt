@@ -1,0 +1,198 @@
+# Master Design & Acquisition Prompt: 40-Unit Launch Roster, Echoes, Vanguards, Bonds & Lore
+
+Use the following comprehensive specification as a design and development prompt for building out the **40-unit launch roster**, unit acquisition systems, Bond mechanics, world lore, and combat/progression frameworks. Everything below consolidates your established roster, your proposed 40-unit expansion (6 additional units beyond the 34-unit baseline), and structured world/system lore to bridge remaining design gaps.
+
+---
+
+## 1. World Lore & Setting Foundation
+
+### The Fracture & The Echoes
+
+Long ago, five great currents of spirit, blade, ki, tide, and ward collided across a shattered realm, leaving behind **Echoes**—residual manifestations of powerful beings, duels, and cataclysms that linger along battlefields and ley-lines. When **Corruption** seeps into these remnants, rogue Echoes and wardens emerge as threats, while **Binding** allows commanders to anchor tamed Echoes into playable combatants. At the apex of this phenomenon stands **The First Echo**, a primordial hybrid anomaly tied to the origin of Echoes itself, and **The Vanguard of the Bond**, a living testament to unbreakable alliances forged in battle rather than summoned from shrines.
+
+### The Five Core Factions (Launch Roster)
+
+* **Ashen Shinobi** *(Shinobi / Shadowcraft)*: Covert operatives and lantern-bearers who strike from smoke and shadow with high attack speed, critical bursts, clones, and forbidden seals.
+
+
+* **Reapers** *(Spirit Blades & Sustained Escalation)*: Spirit-weapon wielders and reapers whose power builds over protracted engagements, balancing spiritual transformations against the risk of Corruption.
+
+
+* **Ascendants** *(Ki, Aura & Transformation)*: Martial seekers and energy channelers who begin modestly and ascend through multi-tier transformations into overwhelming late-wave powerhouses.
+
+
+* **Tidebound Corsairs** *(Sea-Raiders, Economy & Utility)*: Freebooting crews who turn coin, cannonfire, wind, and tides into economic momentum, cooldown acceleration, and tactical utility.
+
+
+* **Hollow Exorcists** *(Wards, Seals & Boss Control)*: Ritualists, bell-ringers, and domain-weavers who weaken foes, purge Corruption, and dismantle complex boss mechanics.
+
+
+
+### Future Factions *(Post-Launch / Expansion Hooks)*
+
+* **The Admiralty**: Naval tacticians focused on formation bonuses, naval bombardment, tidal control, and enemy slow.
+
+
+* **Titan Wardens**: Colossal defenders and transformation specialists built around giant enemies, blocking, heavy AoE, and shifts in scale.
+
+
+
+---
+
+## 2. Launch Roster Architecture: 40 Units Across Acquisition Paths
+
+Expand the **34-unit baseline** to **40 launch units** by adding **6 new units** across cooperative raids, Bond progression, challenges, and story completion:
+
+| Acquisition Method | Unit Count | Proposed Rarity / Class Breakdown | Design Purpose |
+| --- | --- | --- | --- |
+| **Summoning (Echo Shrines)** | **30** | 10 Commons, 10 Epics, 5 Legendaries, 5 Mythics | Core faction roster across 5 factions (6 units per faction)
+
+ |
+| **Boss Binding (Binding Hall)** | **4** | 3 Echoes, 1 Vanguard | Guaranteed boss-shard progression with objective-based shard multipliers
+
+ |
+| **Raids (Colossus Gate)** | **3** *(+3 new)* | 1 Epic, 1 Legendary, 1 Mythic | Co-op multi-phase boss rewards via Raid Tokens & weekly rotations |
+| **Bond-Exclusive (Bond Wall)** | **1** *(+1 new)* | 1 Vanguard | Relationship & objective-driven endgame unlock (e.g., team-up triggers) |
+| **Challenges** | **1** *(+1 new)* | 1 Legendary | Skill/consistency reward from challenge progression |
+| **Story Completion** | **1** *(+1 new)* | 1 Epic | Narrative milestone reward for clearing story progression |
+| **Total Launch Roster** | **40** | **10 Commons, 12 Epics, 7 Legendaries, 6 Mythics, 3 Echoes, 2 Vanguards** | Broad incentives across all game modes and dual endgame Vanguards |
+
+---
+
+## 3. How Units Are Obtained: Systems & Mechanics
+
+### A. Summoning — Echo Shrines (30 Units)
+
+* **Roster Structure**: Five factions of six units each—**2 Commons**, **2 Epics**, **1 Legendary**, and **1 Mythic** per faction.
+
+
+* **The Five Summonable Mythics**:
+1. **Yoru, Last Lantern** *(Ashen Shinobi)* — Burst DPS; charges a lane-wide attack for boss elimination.
+
+
+2. **Aurelian, the Unbroken Edge** *(Reapers)* — Sustained DPS; scales over long/infinite battles and transforms at max stacks.
+
+
+3. **Solen, the Dawn Ascendant** *(Ascendants)* — Scaling AoE DPS; progresses across four transformation tiers up to a screen-wide ultimate.
+
+
+4. **Captain Zephira Vane** *(Tidebound Corsairs)* — Economy / Utility; generates substantial income, trims cooldowns, and summons crew members.
+
+
+5. **Saint Marrow** *(Hollow Exorcists)* — Support / Purification; deploys a sacred domain that purges Corruption, buffs allies, and weakens foes.
+
+
+
+
+* **Shrine Features**: Includes **three rotating unit pools** and a **fragment exchange** so players can target specific archetypes and smooth out duplicate pulls.
+
+### B. Boss Binding — Binding Hall (4 Units: 3 Echoes, 1 Vanguard)
+
+Players defeat specific bosses to collect **boss-specific Echo Shards** and exchange them for playable versions in the Binding Hall:
+
+| Unit Name | Classification & Placement | Source Boss | Suggested Shard Cost | Signature Mechanic |
+| --- | --- | --- | --- | --- |
+| **Gaunt, the Hollow Warden** | Echo — Ground | Early story boss | **30** | Briefly corrupts enemies into attacking one another; crowd control specialist
+
+ |
+| **The Tideborn Echo** | Echo — Hill | Mid-game boss | **40** | Temporarily floods a lane to slow enemies; large-area battlefield control
+
+ |
+| **The Rival Echo** | Echo — Ground | Late-game boss | **50** | Isolates a chosen enemy in a one-on-one duel; priority-target control
+
+ |
+| **The First Echo** | Vanguard — Hybrid *(1 per team)* | Hard-mode endgame boss | **100+** | Copies a mechanic from a teammate; adapts to team composition
+
+ |
+
+* **Shard Payouts by Performance**:
+* **Standard victory**: **1 Echo Shard**
+* **Some Binding objectives completed**: **2–3 Echo Shards**
+* **All Binding objectives completed**: **5 Echo Shards**
+
+
+
+### C. Raids — Colossus Gate (3 Exclusive Units: 1 Epic, 1 Legendary, 1 Mythic)
+
+* **Format & Cadence**: Four-player cooperative battles against multi-phase bosses with distinct mechanics and **weekly raid rotations**.
+* **Economy & Design Philosophy**: Clearing raids awards **Raid Tokens** spent in a **Raid Token Shop** for the **3 raid-exclusive units** (1 Epic, 1 Legendary, 1 Mythic) and evolution materials. Rather than simply power-creeping summonable Mythics, raid units should bring **specialized mechanics** tailored to multi-phase encounters, group synergy, or unique battlefield roles.
+* **Proposed Character Slots (To Flesh Out)**:
+* *Epic Raid Unit*: Early-accessible mechanic/utility piece (e.g., phase-hazard mitigation, stagger/break support, or token-farming enabler).
+* *Legendary Raid Unit*: Mid-tier specialist with strong group or multi-target utility.
+* *Mythic Raid Unit*: Flagship co-op/raid specialist with signature phase-interaction or team-enabling mechanics.
+
+
+
+### D. Bond-Exclusive Units — Bond Wall (1 Exclusive Unit: 1 Vanguard)
+
+* **Unlock Loop**: Players build **Bonds** between specific units and complete associated objectives—such as activating a designated team-up ability **50 times**—to unlock exclusive characters on the **Bond Wall**.
+* **Second Endgame Vanguard (*Vanguard of the Bond*)**: Pairs directly with **The First Echo** (obtained via Boss Binding) to give endgame players two distinct chase Vanguards—one forged by conquering endgame boss Binding, and one earned by cultivating unit partnerships and team-up mastery.
+
+### E. Challenges & Story Completion (2 Additional Units: 1 Legendary, 1 Epic)
+
+* **Challenge-Exclusive Unit (1 Legendary)**: Awarded through **Daily / Weekly Challenge** progression or milestone objectives, rewarding consistent tactical play across rotating conditions.
+* **Story-Completion Unit (1 Epic)**: Awarded upon completing **Story Mode** milestones/campaign clear, giving every player a guaranteed high-utility Epic anchor through story progression alone.
+
+### F. Supporting Game Modes & Progression Loops
+
+* **Story Mode**: Awards Boss Echo Shards, progression materials, and the Story Completion Epic unit.
+* **Daily & Weekly Challenges**: Award evolution materials, fragments, and progression toward the Challenge Legendary unit.
+* **Expeditions**: Dispatching unused roster units yields passive/scheduled materials—giving broader roster depth tangible value.
+* **Weekly Bosses**: Offer special rewards and leaderboard incentives.
+* **Awakening Forge**: Evolves and awakens existing units (with long-term plans for Mythic evolved forms and **branching skill trees**).
+
+---
+
+## 4. Unique Unit Bonds & Roster Synergy
+
+Unit Bonds keep lower-rarity and mid-rarity units relevant into endgame by linking them with higher-rarity allies:
+
+* **Yoru + Aurelian**: Combined strike against the same target.
+
+
+* **Saint Marrow + Cadet of the Edge**: Temporarily awakens the Common *Cadet of the Edge* into a stronger state.
+
+
+* **Captain Vane + Gunner Vesper**: Ricocheting shots generate extra income.
+
+
+* **Kairo + Aurelian**: Rivalry-based power bonuses.
+
+
+
+*Design rule of thumb*: Pair every Bond with clear visual/audio feedback in combat and explicit progress tracking on the **Bond Wall** so players know how close they are to unlocking team-ups and the **Vanguard of the Bond**.
+
+---
+
+## 5. Open Design Items & Balance Guardrails Before Production
+
+Before finalizing 3D/2D models, animations, and ability scripts, lock down these open specifications:
+
+1. **Combat Stats & Placement**: Base damage, range, **Seconds Per Attack (SPA)**, placement costs, placement limits, and upgrade count per unit.
+
+
+2. **Placement & Anti-Air Balance**: Rebalance the ratio of **Ground** vs. **Hill** and **Air** units, and ensure **non-Mythic / lower-rarity units** can reliably hit flying enemies so early-to-mid progression isn't bottlenecked by Mythic pulls.
+
+
+3. **Targeting & AoE Shapes**: Standardize patterns across single-target, cone, line, circle, and full AoE.
+
+
+4. **Evolution, Awakening & Skill Trees**: Define evolution triggers/materials, awakening tiers, and branching skill trees for Mythics.
+
+
+5. **Faction Synergy Thresholds**: Set exact 2/3/4/etc. unit thresholds and bonuses for all five factions.
+
+
+6. **Final Classifications & Lore Details**: Confirm exact rarity/class labels for Echoes and Vanguards, and design the **Vanguard of the Bond**, the **3 Raid units**, the **Challenge Legendary**, and the **Story Epic** (names, factions/origins, placement types, and kits).
+
+
+
+---
+
+### Suggested Next Steps & Follow-Ups
+
+Which part of this blueprint would you like to flesh out next?
+
+1. **Design the 6 New Units**: Create full names, lore blurbs, placement types, rarities/classes, and abilities for the **Vanguard of the Bond**, the **3 Raid units** (Epic, Legendary, Mythic), the **Challenge Legendary**, and the **Story Epic**.
+2. **Build a Full 40-Unit Roster Matrix**: Compile all 40 units in one master table with faction/source, rarity/class, placement type (Ground/Hill/Air/Hybrid), anti-air capability, and role.
+3. **Draft Bond Wall & Raid Mechanics**: Detail exact unlock conditions/team-up triggers for Bonds and boss phases/Raid Token Shop pricing for Colossus Gate.
