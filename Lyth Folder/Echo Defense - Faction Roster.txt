@@ -1,0 +1,7 @@
+| Faction            | Characters to create                                                                                             | Mythic               |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------- | -------------------- |
+| Ashen Shinobi      | Agile ninja in layered cloth and ash-marked armor. Fast attacks and slowing techniques.                          | Yoru                 |
+| Reapers            | Spirit-bound swordsmen with spectral blades and masks. Heavy strikes and sweeping attacks.                       | Aurelian             |
+| Ascendants         | Martial artists with glowing gauntlets and charged energy attacks. Ranged damage, including anti-air.            | Solen                |
+| Tidebound Corsairs | Pirates with hand cannons, harpoons, and sea-worn coats. Crowd control and splash damage.                        | Captain Zephyra Vane |
+| Hollow Exorcists   | Shrine guardians with charms, lanterns, and sealing staffs. Support and purification when bosses corrupt allies. | Saint Marrow         |
