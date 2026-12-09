@@ -1,0 +1,48 @@
+Game Summary
+Concept
+Anime-style Roblox tower defense in the vein of Anime Vanguards and Anime Adventures.
+Every character is original, built on genre fantasies rather than licensed characters, to avoid takedowns.
+Lore: fallen heroes left behind Echoes. Some are hostile (enemies and bosses), and some can be bound as allies (your units).
+One-line hook: enemies adapt to how you play, and bosses can be bound into units.
+Unique systems
+Adaptive enemies: the game tracks what you rely on, and the enemy faction adapts with resistances and counter-spawns. It never hard-counters you.
+Bonds: adjacent units build a Bond meter and unlock named team-up moves. Some units can only be unlocked through Bonds.
+Corruption: bosses corrupt your strongest unit instead of just disabling it. Support units and the Commander can purify it.
+Commander: an avatar on the map with 3 active abilities.
+Relics: pick 1 of 3 random run modifiers between waves.
+Binding: bosses have optional conditions. Each win earns boss-specific Echo Shards, and more conditions met means more shards. Spend the shards to bind the boss as a unit, with no roll involved.
+Rematches and weekly boss: a bound boss returns with a twist, and a weekly boss has a global leaderboard.
+Factions and roster (update 1)
+Ashen Shinobi (ninja), Reapers (spirit-blade), Ascendants (energy fighter), Tidebound Corsairs (pirates), Hollow Exorcists (curse and purification).
+Mythics: Yoru, Aurelian, Solen, Captain Zephyra Vane, and Saint Marrow.
+Each faction has 2 Commons, 1 to 2 Epics, 1 Legendary, and 1 Mythic, about 30 units in total.
+Later factions: Admiralty (naval) and Titan Wardens (giant-slayers), as headline updates.
+Echo Boss units (earned by binding bosses): Gaunt, Tideborn Echo, Rival Echo, and The First Echo as the top Vanguard-tier unit.
+Placement types
+Ground, Hill, and Air at launch, with Water added alongside the first naval map.
+Every type has a weakness, so none is a strict upgrade, and bosses and enemies use these types too.
+Acquisition
+Summoning: 3 visible rotating shrines with displayed odds, fragments instead of dead duplicates, and a soft pity system.
+Binding: the skill-based route to the boss units above.
+Bond-born units and raids (4 players, required roles, weekly rotation with a token shop).
+Other sources: expeditions, daily and weekly challenges, and awakening materials split across game modes.
+Check before launch: Roblox's current rules on paid random items and odds disclosure.
+The Hollow (hub)
+A ring-shaped ruined-shrine plaza with the Echo Shrines in the centre and the Awakening Forge beside them.
+Stations: Story Gates, Colossus Gate (raids), Trial Grounds (dailies), Binding Hall, Dispatch Dock (expeditions), Bond Wall, Token Shop, Barracks, and a trading and leaderboard corner.
+It has empty "ruined" sections that get rebuilt in updates.
+Update philosophy
+Alternate small updates (new strategies, characters, synergies) with occasional power-level updates.
+Anti power creep: new units are mostly sidegrades, and Awakenings let old units climb too.
+Outside player feedback (from your friend, not decided yet)
+Endgame: should be very rewarding, and only beatable with endgame gear earned by grinding.
+Synergy: unit synergy is important.
+Traits: should be fairly attainable.
+Game modes: should refresh each update, but not too much.
+Where this fits with what we've designed:
+
+Synergy lines up with Bonds and faction bonuses.
+Fresh game modes line up with the update cadence.
+Attainable traits aren't designed yet. If you add traits, a guaranteed path (like Binding shards) would match that.
+"Endgame only beatable with endgame gear" is a stricter version of what we have. The risk is that it conflicts with our anti power-creep promise, so it needs a deliberate decision.
+map specific types for example water maps you have to have water units or something of that sort
