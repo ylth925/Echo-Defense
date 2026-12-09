@@ -1,0 +1,235 @@
+introShowed: true
+accounts:
+    - name: Default
+      settings:
+        disabled: false
+        gatherLoot: true
+        convertOnFullBagHarvest: false
+        searchMissingPlanters: false
+        pathfindWhenPlanting: false
+        resetWhenHarvesting: false
+        useTimeAsCursor: false
+        autoPlanters:
+            enabled: false
+            harvestAutomatically: true
+            harvestAfterHours: 2
+            harvestMinHours: 2
+            harvestFullyGrown: false
+            maxPlanters: 3
+            nearCapStartHours: 22.5
+            nearCapPenaltyWeight: 0.25
+            maxSlotsPerNectarEarly: 2
+            gatherFieldNectarSipping: false
+            gatherFieldNectarRequire: false
+            gatherInPlanterField: false
+            onlyGatherInPlanterField: false
+            lootSchedules:
+                enabled: false
+                selectedCombos: []
+                policy: always
+                itemPriority: []
+                comboPriorities: []
+            algorithm: ""
+            fields: []
+            planters: []
+            nectars: []
+      state:
+        degradation: {}
+        durationHours: 12
+        granularityHours: 1
+        snapToGrid: 60
+        currentPage: 0
+        cursor: 0
+        lastTick: 0
+        tickStart: 0
+        tickStop: 0
+        anchorUnix: 1794726440
+        historyVersion: 1
+        cursorVersion: 1
+        history: []
+        lootSchedules: []
+        cycle1:
+            cursor: 0
+            tracks:
+                - uid: 5fc6c63b-8dd1-4e5e-8c21-b50caf9c6fc9
+                  type: Tacky Planter
+                  field: Dandelion
+                  start: 0
+                  duration: 22499
+                  active: true
+                  placed: 1794726440
+                - uid: c90cb399-698a-4121-8990-af824457c974
+                  type: Blue Clay Planter
+                  field: Pine Tree
+                  start: 22499
+                  duration: 17814
+                - uid: 9731b46b-dcc6-4ada-ba97-ed7293168316
+                  type: Blue Clay Planter
+                  field: Bamboo
+                  start: 40313
+                  duration: 18186
+                - uid: 1258670f-1826-40e8-a6d8-ee376c7bf5e3
+                  type: Tacky Planter
+                  field: Dandelion
+                  start: 58499
+                  duration: 11219
+                - uid: 368cd64e-810d-48ec-acf2-170a8e0d8cc3
+                  type: Blue Clay Planter
+                  field: Pine Tree
+                  start: 69718
+                  duration: 9600
+                - uid: ed78a4d2-062f-47a3-9ae4-ac1902d3b1b6
+                  type: Blue Clay Planter
+                  field: Bamboo
+                  start: 79318
+                  duration: 9508
+                - uid: b30ac708-5f9e-44ee-8b5f-11a56395d8aa
+                  type: Tacky Planter
+                  field: Dandelion
+                  start: 88826
+                  duration: 18644
+                - uid: 00d201f1-d9a7-4840-b5a8-15b5e65dd6a0
+                  type: Blue Clay Planter
+                  field: Pine Tree
+                  start: 107470
+                  duration: 15628
+                - uid: ff465aea-964e-43d2-bf8a-530dbccadff9
+                  type: Pesticide Planter
+                  field: Bamboo
+                  start: 123098
+                  duration: 7200
+                - uid: eec75a4d-0e9d-4ef7-9913-a6862b978f5c
+                  type: Candy Planter
+                  field: Pineapple
+                  start: 130298
+                  duration: 9600
+                - uid: 1df057a4-ba51-4585-a1ba-876d12744337
+                  type: Tacky Planter
+                  field: Sunflower
+                  start: 139898
+                  duration: 12054
+                - uid: 8919f8da-7c67-4260-82c2-3734d00aec5a
+                  type: Tacky Planter
+                  field: Dandelion
+                  start: 151952
+                  duration: 22499
+        cycle2:
+            cursor: 0
+            tracks:
+                - uid: 52e93ee8-05e4-46e0-9801-222e4ab444ed
+                  type: Pesticide Planter
+                  field: Spider
+                  start: 0
+                  duration: 22499
+                  active: true
+                  placed: 1794726461
+                - uid: 1b824af3-e0e9-475c-9852-b7d340be1cd9
+                  type: Pesticide Planter
+                  field: Rose
+                  start: 22499
+                  duration: 36000
+                - uid: 8f138df2-37f1-4992-ac11-e008858dccfb
+                  type: Pesticide Planter
+                  field: Mushroom
+                  start: 58499
+                  duration: 30327
+                - uid: bc77838c-639d-459c-8ecf-4d2ec163b274
+                  type: Pesticide Planter
+                  field: Stump
+                  start: 88826
+                  duration: 18644
+                - uid: 0ded3ef6-9c0a-4455-9dad-d8d8f16e2443
+                  type: Pesticide Planter
+                  field: Spider
+                  start: 107470
+                  duration: 7200
+                - uid: 6503587a-65b3-43a5-8a66-ef92c81b13eb
+                  type: Pesticide Planter
+                  field: Rose
+                  start: 114670
+                  duration: 8428
+                - uid: 0975c70b-e503-42b2-9f03-e7d8fb9c54e3
+                  type: Tacky Planter
+                  field: Mushroom
+                  start: 123098
+                  duration: 7200
+                - uid: ed920d96-2cbe-4231-aed0-92105ec521c5
+                  type: Pesticide Planter
+                  field: Stump
+                  start: 130298
+                  duration: 9600
+                - uid: 028635ce-b9e8-4ead-97b5-54ea2107a0db
+                  type: Pesticide Planter
+                  field: Spider
+                  start: 139898
+                  duration: 12054
+                - uid: e3694e92-f0fb-4562-8a1a-015956caa1f8
+                  type: Pesticide Planter
+                  field: Strawberry
+                  start: 151952
+                  duration: 22499
+        cycle3:
+            cursor: 0
+            tracks:
+                - uid: 3fbf0526-2dc7-4e4b-98df-62d5a5fcfed9
+                  type: Candy Planter
+                  field: Pineapple
+                  start: 0
+                  duration: 9600
+                  active: true
+                  placed: 1794726488
+                - uid: 41335177-844f-4b97-8810-6559574dc97b
+                  type: Red Clay Planter
+                  field: Sunflower
+                  start: 9600
+                  duration: 20819
+                - uid: f38190a1-fc4d-4365-b71a-f6d820c7f633
+                  type: Red Clay Planter
+                  field: Pumpkin
+                  start: 30419
+                  duration: 20571
+                - uid: 0e98eb93-b07d-467b-bc34-df39610af71b
+                  type: Candy Planter
+                  field: Pineapple
+                  start: 50990
+                  duration: 7509
+                - uid: 2a036e52-2557-45ba-aa13-afcc775c73c2
+                  type: Red Clay Planter
+                  field: Sunflower
+                  start: 58499
+                  duration: 20819
+                - uid: b2976dad-2a73-4280-bf4e-d587068b8eb8
+                  type: Red Clay Planter
+                  field: Pumpkin
+                  start: 79318
+                  duration: 20571
+                - uid: b4bdfb0a-7c6b-4c4e-9f34-d0acfe9790b8
+                  type: Candy Planter
+                  field: Pineapple
+                  start: 99889
+                  duration: 7581
+                - uid: a50e4076-74aa-4ae6-b1ef-3a49e0027751
+                  type: Tacky Planter
+                  field: Sunflower
+                  start: 107470
+                  duration: 15628
+                - uid: 0c0264cd-296b-4260-87f4-4e2c32202b3d
+                  type: Red Clay Planter
+                  field: Pumpkin
+                  start: 123098
+                  duration: 19317
+                - uid: 3fa2b460-70ce-43ed-a8e0-23248998f4e4
+                  type: Blue Clay Planter
+                  field: Blue Flower
+                  start: 142415
+                  duration: 18382
+                - uid: 382d550b-2d09-4bbe-a23c-85b264956a1a
+                  type: Blue Clay Planter
+                  field: Pine Tree
+                  start: 160797
+                  duration: 7582
+                - uid: e20e297e-a876-4a67-9e0d-bc32ca6fe885
+                  type: Red Clay Planter
+                  field: Pumpkin
+                  start: 168379
+                  duration: 11648
